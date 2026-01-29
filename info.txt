@@ -1,0 +1,8 @@
+Version Control Systems (Git)
+Hosting Platforms (GitHub & GitLab)
+Operating System Basics (Linux)
+Containerization with (Docker)
+Cloud Providers (AWS, Azure, GCP)
+Configuration Management Tools (Ansible)
+Infrastructure Provisioning & Monitoring (Terraform & Grafana)
+Container Orchestration with (Kubernetes)
